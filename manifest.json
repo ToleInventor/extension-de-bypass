@@ -48,14 +48,14 @@
         "https://*.atlascapture.io/*"
       ],
       "js": [
-        "content.js",
-        "flr-ui.js",
-        "payments-ui.js"
+        "content.js/content.js",
+        "flr-ui.js/flr-ui.js",
+        "payments-ui.js/payments-ui.js"
       ],
       "run_at": "document_end"
     }
   ],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js/background.js"
   }
 }
